@@ -1,0 +1,20 @@
+{
+  "name": "skills-ppt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "slidev create.md --open",
+    "build": "slidev build create.md",
+    "export": "slidev export create.md",
+    "export-png": "slidev export create.md --format png"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@slidev/cli": "^52.14.1",
+    "@slidev/theme-apple-basic": "^0.25.1"
+  }
+}
